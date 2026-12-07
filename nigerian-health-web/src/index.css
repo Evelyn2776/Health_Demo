@@ -4,10 +4,39 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+  background: #ffffff;
+  color: #222;
+  -webkit-font-smoothing: antialiased;
 }
 
 #root {
   min-height: 100vh;
+}
+
+::selection {
+  background: #c8e6c9;
+  color: #1b5e20;
+}
+
+/* Slim, brand-coloured scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f8e9;
+}
+::-webkit-scrollbar-thumb {
+  background: #a5d6a7;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4caf50;
 }

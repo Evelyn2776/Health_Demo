@@ -1,5 +1,23 @@
 # Nigerian Health & Fitness App
 
+## 🍲 ChopWell Portfolio
+
+**ChopWell** is the meal-planning side of this project: a healthy eating app built **purely around Nigerian dishes**.
+It generates 7-day meal plans with complete nutrition (calories, protein, carbs, fat, fibre) for weight loss,
+maintenance or muscle gain — using jollof rice, egusi, pounded yam, moi moi, ofada rice, suya and more. No foreign menus.
+
+- **Live portfolio + interactive demo:** [`nigerian-health-web/`](nigerian-health-web) — React + Vite + MUI
+- **Meal-plan engine & dish database:** [`nigerian-health-web/src/data/nigerianDishes.js`](nigerian-health-web/src/data/nigerianDishes.js)
+- **Mobile app:** [`nigeria_health_demo/`](nigeria_health_demo) — React Native + Expo
+
+```bash
+cd nigerian-health-web && npm install && npm run dev   # http://localhost:3000
+```
+
+The portfolio is deployed to GitHub Pages via [`.github/workflows/deploy-chopwell.yml`](.github/workflows/deploy-chopwell.yml).
+
+---
+
 ## Overview
 
 A comprehensive health and fitness application tailored specifically for Nigerian users. This app provides personalized health tracking, Nigerian food calorie calculation, activity monitoring, water intake tracking, and intelligent recommendations based on Nigerian cuisine, climate, and cultural considerations.
